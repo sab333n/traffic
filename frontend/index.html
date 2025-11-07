@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Traffic Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <nav class="nav">
+      <h1 class="nav__title">Traffic Monitoring Dashboard</h1>
+      <div class="nav__links">
+        <span class="nav__link nav__link--active">Home</span>
+        <a class="nav__link" href="live.html">Live Camera</a>
+        <a class="nav__link" href="accident.html">Accident Detector</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h2>Choose a module</h2>
+      <p>
+        Monitor the live TrafficVision feed or review the provided Seattle crash footage to annotate collision events.
+        Select a workspace below to get started.
+      </p>
+    </section>
+
+    <section class="card-grid">
+      <a class="card" href="live.html">
+        <h3>Live Camera</h3>
+        <p>Watch camera 511ny-3597 directly from TrafficVision and open it in a dedicated full-window view.</p>
+        <span class="card__cta">Open live feed</span>
+      </a>
+
+      <a class="card" href="accident.html">
+        <h3>Accident Detector</h3>
+        <p>Inspect the supplied crash video, jump to timestamps, and log events for later review or export.</p>
+        <span class="card__cta">Review crash footage</span>
+      </a>
+    </section>
+
+    <footer class="page__footer">
+      <p>Traffic tools for quick incident triage and video review – all local to your machine.</p>
+    </footer>
+  </div>
+</body>
+
+</html>
+

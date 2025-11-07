@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accident Detector | Traffic Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <nav class="nav">
+      <h1 class="nav__title">Accident Detector</h1>
+      <div class="nav__links">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="live.html">Live Camera</a>
+        <span class="nav__link nav__link--active">Accident Detector</span>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h2>Review recorded footage</h2>
+      <p>
+        Use the controls below to scrub through the sample Seattle crash footage, drop crash markers, and export the
+        annotated events as JSON for further analysis.
+      </p>
+    </section>
+
+    <section class="video-layout">
+      <article class="player-panel">
+        <div class="player-panel__overlay" id="video-alert" hidden>
+          <span>⚠️ Potential collision detected</span>
+        </div>
+        <video id="traffic-video" controls preload="metadata">
+          <source src="accident_sample2.mp4" type="video/mp4" />
+          Your browser does not support MP4 playback.
+        </video>
+        <div class="player-panel__timeline">
+          <label for="scrub">Seek:</label>
+          <input type="range" id="scrub" min="0" max="100" value="0" step="0.01" />
+          <span id="timecode">00:00.000</span>
+        </div>
+      </article>
+
+      <div class="video-actions">
+        <button id="auto-detect" class="secondary">Run Auto Detection</button>
+        <span id="auto-status" class="video-status">Auto detection ready.</span>
+        <button id="add-crash">Mark Crash (⌘/Ctrl + Enter)</button>
+        <button id="export-crashes" class="secondary">Export Events (JSON)</button>
+      </div>
+
+      <aside class="events-panel">
+        <header class="events-panel__header">
+          <h2>Crash Events</h2>
+          <p class="events-panel__hint">
+            Click a timestamp to jump in the video. Notes update automatically as you type.
+          </p>
+        </header>
+        <div id="events-empty" class="events-panel__empty">
+          <p>No crashes logged yet.</p>
+          <p class="events-panel__hint">Start playback and press “Mark Crash” whenever you spot a collision.</p>
+        </div>
+        <ul id="events-list" class="events-panel__list"></ul>
+      </aside>
+    </section>
+
+    <footer class="page__footer">
+      <p>
+        Keyboard shortcut: <kbd>⌘</kbd>/<kbd>Ctrl</kbd> + <kbd>Enter</kbd> to mark a crash at the current timestamp.
+      </p>
+    </footer>
+  </div>
+
+  <script src="accident.js" type="module"></script>
+</body>
+
+</html>
+

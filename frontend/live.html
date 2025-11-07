@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Camera | Traffic Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <nav class="nav">
+      <h1 class="nav__title">Live Camera</h1>
+      <div class="nav__links">
+        <a class="nav__link" href="index.html">Home</a>
+        <span class="nav__link nav__link--active">Live Camera</span>
+        <a class="nav__link" href="accident.html">Accident Detector</a>
+      </div>
+    </nav>
+
+    <section class="embed-panel">
+      <header class="embed-panel__header">
+        <h2>TrafficVision Cameras (Monroe Region)</h2>
+        <div class="embed-panel__header-links">
+          <a href="https://trafficvision.live/?search=moNROE&camera=511ny-2773" target="_blank" rel="noopener noreferrer">
+            Camera 511ny-2773
+          </a>
+          <a href="https://trafficvision.live/?search=moNROE&camera=511ny-967" target="_blank" rel="noopener noreferrer">
+            Camera 511ny-967
+          </a>
+        </div>
+      </header>
+
+      <div class="embed-pair">
+        <article class="embed-panel__item">
+          <h3>Camera 511ny-2773</h3>
+          <div class="embed-panel__frame">
+            <iframe
+              src="https://trafficvision.live/?search=moNROE&camera=511ny-2773"
+              title="TrafficVision Live Camera 511ny-2773"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+
+        <article class="embed-panel__item">
+          <h3>Camera 511ny-967</h3>
+          <div class="embed-panel__frame">
+            <iframe
+              src="https://trafficvision.live/?search=moNROE&camera=511ny-967"
+              title="TrafficVision Live Camera 511ny-967"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+      </div>
+
+      <p class="embed-panel__note">
+        These feeds are embedded directly from <em>trafficvision.live</em>. If either appears blank, allow third-party
+        cookies and pop-ups for this site.
+      </p>
+    </section>
+
+    <footer class="page__footer">
+      <p>Live traffic data courtesy of TrafficVision. Switch to the Accident Detector to review archived footage.</p>
+    </footer>
+  </div>
+</body>
+
+</html>
+
